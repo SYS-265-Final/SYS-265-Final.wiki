@@ -13,3 +13,7 @@ I created two new local accounts on the computer: bickenbugget and bickenbugget-
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/357fd099-ee50-4da9-a82c-e905b9c7f394)
 
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/ad093c11-6293-4c12-a109-cd4913605061)
+
+After this I set the hostname to WKS01.
+
+
