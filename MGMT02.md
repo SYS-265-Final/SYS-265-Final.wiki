@@ -19,6 +19,9 @@ This is a Ubuntu machine.
     1. ```vi /etc/netplan/00-installer-config.yaml```
     2. Used the configuration file found [here.](https://github.com/SYS-265-Final/SYS-265-Final/tree/main/Configuration%20Files/MGMT02)
     3. ```sudo netplan apply```
+6. Configuring hostname:
+    1. ```hostname MGMT02```
 
 Confirmation:  
-![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/59ae17bd-530f-45ea-aa64-b9d26da1b788)
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/59ae17bd-530f-45ea-aa64-b9d26da1b788)  
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/5d6bb563-26b1-4012-80d8-f0c717d95253)
