@@ -32,3 +32,9 @@ After this I booted up server manager, ensured that DC01 was added to the server
 
 After this I navigated to Active Directory Users and Computers, and under bickenbugget.local and in the Users folder, I created a standard user named bickenbugget and an administrator user named bickenbugget-adm. I set bickenbugget-adm as an administrator by right clicking the user, and under the Member Of tab I set the user as part of the Administrators and Domain Admins groups.
 
+# Setting up DNS
+
+I started by booting up DNS manager. Underneath reverse lookup zones, I created a new zone, and followed through the wizard. I set the network ID to 172.16.1, and finished through the wizard. I then went to my Forward lookup zones, and created a new A record for each VM, giving it the appropriate IP and name, and ensuring to create an associated pointer (PTR) record.
+
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/d0a811c1-517c-4d50-9f76-524dd87ceb3d)
+
