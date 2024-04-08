@@ -1,1 +1,24 @@
 # DHCP01
+
+# [Issue #3](https://github.com/SYS-265-Final/SYS-265-Final/issues/3)
+
+1. Created initial snapshot.
+2. Connected to the LAN ethernet adapter.  
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/a78292ae-1a73-4dc8-8244-24738f617071)
+3. Changing initial account information.
+    1. ```passwd``` & set to ```abc123!```
+4. Creating a new user: 
+    1. ```adduser bickenbugget```
+    2. Set password to: ```abc123!```
+    3. ```adduser bickenbugget-adm```
+    4. Set password to: ```abc123!```
+    5. ```usermod -aG wheel bickenbugget-adm```
+5. Configuring the network:  
+    1. ```nmtui```  
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/7a47c28e-3b05-4661-8b2d-060c3827da5a)
+6. Configuring hostname:
+    1. ```nmtui```  
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/cc2641f8-7ed7-48cd-8542-e789b6250bad)
+
+Confirmation:  
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/9bfd916e-79c0-4a2d-987c-b33982d6cf10)
