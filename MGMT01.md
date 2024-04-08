@@ -22,4 +22,5 @@ Confirmation:
 
 # Joining bickenbugget.local
 
-I now needed to join MGMT01to my bickenbugget.local domain. I first adjusted my preferred DNS to 172.16.1.12 in order to locate the domain. I then went to my system properties and set myself as a member of the bickenbugget.local domain, providing the credentials for my administrator account, and then restarted the VM. I then logged into administrator@isaiah.local, with my appropriate credentials.
+I now needed to join MGMT01to my bickenbugget.local domain. I first adjusted my preferred DNS to 172.16.1.12 in order to locate the domain. I then went to my system properties and set myself as a member of the bickenbugget.local domain, providing the credentials for my administrator account, and then restarted the VM. I then logged into administrator@bickenbugget.local, with my appropriate credentials.
+
