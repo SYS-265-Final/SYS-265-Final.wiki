@@ -28,4 +28,7 @@ I now needed to join MGMT01to my bickenbugget.local domain. I first adjusted my 
 
 After this I booted up server manager, ensured that DC01 was added to the server list, and went to add roles and features. Here I selected MGMT01, and went to the features tab, and installed DHCP server tools, DNS server tools, and file services tools from underneath Remote Server Administration Tools, and then under Role Administration Tools.
 
+# Adding domain users
+
+After this I navigated to Active Directory Users and Computers, and under bickenbugget.local and in the Users folder, I created a standard user named bickenbugget and an administrator user named bickenbugget-adm. I set bickenbugget-adm as an administrator by right clicking the user, and under the Member Of tab I set the user as part of the Administrators and Domain Admins groups.
 
