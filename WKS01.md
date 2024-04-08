@@ -14,6 +14,16 @@ I created two new local accounts on the computer: bickenbugget and bickenbugget-
 
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/ad093c11-6293-4c12-a109-cd4913605061)
 
-After this I set the hostname to WKS01.
+After this I set the hostname to WKS01, and awaited further configuration.
 
+# Joining the bickenbugget.local domain
 
+First I went to my network and internet settings, and then to change adapter options, and edited my properties for my Ethernet0 connection, and then edited my IPv4 settings. Here I adjusted the preferred DNS to use the 172.16.1.12 and the secondary DNS to use 172.16.1.13:
+
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/b020154e-8d24-424d-b68d-3bab83a0c23c)
+
+After this I navigated to my system properties, and I set the domain to bickenbugget, and signed in with my bickenbugget-adm account.
+
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/296f8d17-f621-4a43-a1fd-c6c05fd52f47)
+
+After a restart WKS01 had been joined to the domain.
