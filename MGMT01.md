@@ -18,3 +18,8 @@ This is a Windows machine.
 
 Confirmation:  
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/a49434b2-7b23-44fe-9949-beb112986d91)
+
+
+# Joining bickenbugget.local
+
+I now needed to join MGMT01to my bickenbugget.local domain. I first adjusted my preferred DNS to 172.16.1.12 in order to locate the domain. I then went to my system properties and set myself as a member of the bickenbugget.local domain, providing the credentials for my administrator account, and then restarted the VM. I then logged into administrator@isaiah.local, with my appropriate credentials.
