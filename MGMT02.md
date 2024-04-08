@@ -25,3 +25,11 @@ This is a Ubuntu machine.
 Confirmation:  
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/59ae17bd-530f-45ea-aa64-b9d26da1b788)  
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/5d6bb563-26b1-4012-80d8-f0c717d95253)
+
+# Joining the bickenbugget.local domain
+
+First update packages using `sudo apt-get update`. After this adjust /etc/netplan/00-installer-config.yaml to search for the domain bickenbugget.local.
+
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/43b1f31f-5a0b-468a-8c02-dc351862bedc)
+
+After this apply the netplan with `sudo netplan apply`. I then ran the command `sudo realm join -v bickenbugget.local`, providing administrator credentials when prompted. After this I was successfully joined to the domain.
