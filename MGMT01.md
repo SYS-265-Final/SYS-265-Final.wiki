@@ -38,3 +38,10 @@ I started by booting up DNS manager. Underneath reverse lookup zones, I created 
 
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/d0a811c1-517c-4d50-9f76-524dd87ceb3d)
 
+# Adjusting Firewall Rules
+
+In order to allow ICMP requests through the Firewall, I needed to adjust the settings. I did this by navigating to the Windows Firewall advanced settings. Here I found "File and printer sharing (ICMPv4 in)" underneath inbound rules, and allowed them through.
+
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/1c8671cd-7d9d-4090-838b-796521207b9b)
+
+
