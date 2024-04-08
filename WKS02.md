@@ -24,3 +24,9 @@ After this I navigated to my system properties, and I set the domain to bickenbu
 
 After a restart WKS02 had been joined to the domain.
 
+# Adjusting Firewall rules
+
+In order to allow ICMP requests through the Firewall, I needed to adjust the settings. I did this by navigating to the Windows Firewall advanced settings. Here I found "File and printer sharing (ICMPv4 in)" underneath inbound rules, and allowed them through.
+
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/1c8671cd-7d9d-4090-838b-796521207b9b)
+
