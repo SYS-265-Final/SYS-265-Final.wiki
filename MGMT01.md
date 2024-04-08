@@ -24,3 +24,7 @@ Confirmation:
 
 I now needed to join MGMT01to my bickenbugget.local domain. I first adjusted my preferred DNS to 172.16.1.12 in order to locate the domain. I then went to my system properties and set myself as a member of the bickenbugget.local domain, providing the credentials for my administrator account, and then restarted the VM. I then logged into administrator@bickenbugget.local, with my appropriate credentials.
 
+# Installing DNS, DHCP, and file services
+
+After this I booted up server manager, and went to add roles and features. Here I went to the features tab, and installed DHCP server tools, DNS server tools, and file services tools from underneath Remote Server Administration Tools, and then under Role Administration Tools.
+
