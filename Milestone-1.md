@@ -11,7 +11,7 @@
 > **Labels** can be found at this link here: 
 > https://github.com/SYS-265-Final/SYS-265-Final/labels
 > 
-> **Milestones** can be found at this link here: https://github.com/SYS-265-Final/SYS-265-Final/wiki#milestones-
+> **Milestones** can be found at this link here: https://github.com/SYS-265-Final/SYS-265-Final/milestones
 > 
 > **Boards** can be found at this link here: 
 > https://github.com/orgs/SYS-265-Final/projects/1/views/1
