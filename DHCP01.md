@@ -22,3 +22,17 @@
 
 Confirmation:  
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/9bfd916e-79c0-4a2d-987c-b33982d6cf10)
+
+
+## [Issue #40](https://github.com/SYS-265-Final/SYS-265-Final/issues/40)
+
+[MGMT02 Original](https://github.com/SYS-265-Final/SYS-265-Final//wiki/MGMT02#setting-up-dhcp01)
+
+### Setting up ```DHCP01```
+
+1. ```sudo adduser deployer``` & ```passwd deployer```
+2. ```sudo usermod -aG wheel deployer```
+3. ```cd /etc/sudoers.d/```
+4. ```wget https://raw.githubusercontent.com/SYS-265-Final/SYS-265-Final/main/Configuration-Files/Ansible/linux-sudo-config```
+5. ```mv linux-sudo-config sys-265-final```
+6. On ```MGMT01```, ```ssh-copy-id -i id_rsa.pub deployer@172.16.1.10```
