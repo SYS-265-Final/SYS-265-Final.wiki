@@ -27,3 +27,15 @@ Confirmation:
 1. Configuring the DNS network preference:  
     1. ```nmtui```  
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/667ef27e-b92c-4017-a58a-1de662ef137b)
+
+## [Issue #40](https://github.com/SYS-265-Final/SYS-265-Final/issues/40)
+
+[MGMT02 Original](https://github.com/SYS-265-Final/SYS-265-Final//wiki/MGMT02#setting-up-dhcp01)
+
+### Setting up ```DHCP02```
+
+1. ```sudo adduser deployer``` & ```passwd deployer``
+2. ```sudo usermod -aG wheel deployer```
+3. ```cd /etc/sudoers.d/```
+4. ```wget https://raw.githubusercontent.com/SYS-265-Final/SYS-265-Final/main/Configuration-Files/Ansible/linux-sudo-config```
+5. ```mv linux-sudo-config sys-265-final```
