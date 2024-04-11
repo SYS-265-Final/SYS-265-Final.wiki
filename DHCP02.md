@@ -22,3 +22,8 @@
 
 Confirmation:  
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/e2bebeed-a77a-4062-ba0e-11b7abfb4719)
+
+# Adjusting DNS preference
+1. Configuring the DNS network preference:  
+    1. ```nmtui```  
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/667ef27e-b92c-4017-a58a-1de662ef137b)
