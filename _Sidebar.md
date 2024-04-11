@@ -11,7 +11,7 @@
 * [DC01](https://github.com/SYS-265-Final/SYS-265-Final//wiki/DC01)
 * [DC02](https://github.com/SYS-265-Final/SYS-265-Final//wiki/DC02)
 * [MGMT01](https://github.com/SYS-265-Final/SYS-265-Final//wiki/MGMT01)
-* [MGMT02](https://github.com/SYS-265-Final/SYS-265-Final//wiki/MGMT02)
+* [MGMT02 (Ansible Controller)](https://github.com/SYS-265-Final/SYS-265-Final//wiki/MGMT02)
 * [WKS01](https://github.com/SYS-265-Final/SYS-265-Final//wiki/WKS01)
 * [WKS02 ](https://github.com/SYS-265-Final/SYS-265-Final//wiki/WKS02)
 * [DFS01](https://github.com/SYS-265-Final/SYS-265-Final//wiki/DFS01)
