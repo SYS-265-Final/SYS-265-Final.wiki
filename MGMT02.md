@@ -31,7 +31,7 @@
 4. ```wget https://raw.githubusercontent.com/SYS-265-Final/SYS-265-Final/main/Configuration-Files/Ansible/linux-sudo-config```
 5. ```mv linux-sudo-config sys-265-final```
 
-### Back to ```MGMT01```
+### Back to ```MGMT02```
 1. ```ssh-copy-id -i id_rsa.pub deployer@172.16.1.11```
 2. Used [this](https://github.com/SYS-265-Final/SYS-265-Final/blob/main/Configuration-Files/Ansible/inventory.txt) file as the inventory.txt file in ```~/ansible/```
 
