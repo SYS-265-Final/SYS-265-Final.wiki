@@ -57,3 +57,14 @@ Confirm connection:
 11. Select yes to setting up a replication group
 12. Select DFS01 as the primary member
 13. Finish through the install wizard
+
+
+## Setting up Deploy Wallpaper Group Policy
+
+1. Move corporate wallpaper into DFS share
+2. Open up Group Policy Management
+3. Right click bickenbugget.local, and select "Create a new GPO and link it here".
+4. Set the name to "Deploy Wallpaper"
+5. Right click the GPO and select edit
+6. Under User Configuration navigate to Policies > Administrative Templates > Desktop > Desktop. Double click on Desktop Wallpaper to edit the setting.
+7. Set to enabled, and set the path to "\\bickenbugget.local\dfsshare\SYS265\wallpaper.png"
