@@ -24,4 +24,3 @@ Configure network adapters & interfaces to achieve initial connection.
     5. Restart: ```13```.
 
 Confirm connection:  
-![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/f923bb31-3022-48c1-ae6a-88c5cd336606)
