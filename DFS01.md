@@ -68,3 +68,4 @@ Confirm connection:
 5. Right click the GPO and select edit
 6. Under User Configuration navigate to Policies > Administrative Templates > Desktop > Desktop. Double click on Desktop Wallpaper to edit the setting.
 7. Set to enabled, and set the path to "\\bickenbugget.local\dfsshare\SYS265\wallpaper.png"
+8. Open command prompt and run the command `gpupdate /force`, and log out and back in to Group Policy is working as intended.
