@@ -55,3 +55,5 @@ Confirm connection:
 9. Set the local path to "C:\dfsshare", and ensure users have read and write permissions
 10. Repeat steps 5-9 with DFS02
 11. Select yes to setting up a replication group
+12. Select DFS01 as the primary member
+13. Finish through the install wizard
