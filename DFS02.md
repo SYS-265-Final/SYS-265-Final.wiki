@@ -27,3 +27,18 @@ Confirm connection:
 
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/75adb6ee-5e62-4740-ac52-41e41fd280a3)
 
+## Join bickenbugget.local
+
+1. Run PowerShell with the command `PowerShell`
+2. Run the command `Add-Computer -DomainName bickenbugget.local -Restart`
+3. Supply AD administrator credentials
+
+## Install DFS Replication server role
+
+1. From MGMT01, open Server Manager
+2. Navigate to add roles and features
+3. Select DFS01
+4. Navigate to roles
+5. From underneath File & Storage Services, and then underneath File and ISCSI, add the DFS Replication and DFS Namespaces roles.
+6. Finish the installation, selecting "Restart the destination automatically if required"
+
