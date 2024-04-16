@@ -24,3 +24,11 @@ Configure network adapters & interfaces to achieve initial connection.
     5. Restart: ```13```.
 
 Confirm connection:  
+
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/75adb6ee-5e62-4740-ac52-41e41fd280a3)
+
+## Join bickenbugget.local
+
+1. Run PowerShell with the command `PowerShell`
+2. Run the command `Add-Computer -DomainName bickenbugget.local -Restart`
+3. Supply AD administrator credentials
