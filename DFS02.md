@@ -33,7 +33,7 @@ Confirm connection:
 2. Run the command `Add-Computer -DomainName bickenbugget.local -Restart`
 3. Supply AD administrator credentials
 
-## Install DFS Replication server role
+## Install DFS Replication & Namespace server role
 
 1. From MGMT01, open Server Manager
 2. Navigate to add roles and features
