@@ -41,3 +41,17 @@ Confirm connection:
 4. Navigate to roles
 5. From underneath File & Storage Services, and then underneath File and ISCSI, add the DFS Replication and DFS Namespaces roles.
 6. Finish the installation, selecting "Restart the destination automatically if required"
+
+## Creating a DFS share 
+
+1. Open up DFS management on MGMT01
+2. Create a new DFS namespace
+3. Name the space "dfsshare"
+4. Click edit settings and ensure that user have read & write permissions
+5. After finishing creating the name space, create a new folder.
+6. Set the name to "SYS265"
+7. Set the folder target to \\DFS01\dfs01 
+8. Select "Yes" to creating a new folder
+9. Set the local path to "C:\dfsshare", and ensure users have read and write permissions
+10. Repeat steps 5-9 with DFS02
+11. Select yes to setting up a replication group
