@@ -15,5 +15,5 @@
 * [WKS01](https://github.com/SYS-265-Final/SYS-265-Final//wiki/WKS01)
 * [WKS02 ](https://github.com/SYS-265-Final/SYS-265-Final//wiki/WKS02)
 * [DFS01](https://github.com/SYS-265-Final/SYS-265-Final//wiki/DFS01)
-* [DFS02](https://github.com/SYS-265-Final/SYS-265-Final//wiki/DC02)
+* [DFS02](https://github.com/SYS-265-Final/SYS-265-Final//wiki/DFS02)
 * [UTIL01](https://github.com/SYS-265-Final/SYS-265-Final//wiki/UTIL01)
