@@ -70,13 +70,18 @@ Confirmation:
     1. ```nmtui```  
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/667ef27e-b92c-4017-a58a-1de662ef137b)
 
-# Setting up redundant DHCP
-1. Install DHCP and configure services
-    1. sudo yum install dhcp
-    2. sudo vi /etc/dhcp/dhcpd.conf 
-2. Adjust firewall to allow DHCP communication between DHCP01 and DHCP02
-    1. sudo iptables -A INPUT -p udp -m state --state NEW -m udp --dport 67 -j ACCEPT
-    2. sudo iptables -A INPUT -s 172.16.1.11/24 -p tcp -m state --state NEW -m tcp --dport 647 -j ACCEPT
-3. Confirm dhcpd.conf is properly configured
-    1. dhcpd -t -cf /etc/dhcp/dhcpd.conf
+### Setting up redundant DHCP
+1. Install DHCP
+    1. ```sudo yum install dhcp -y```
+2. Edit the DHCP configuration
+    1. ```sudo vi /etc/dhcp/dhcpd.conf```
+3. Fill in with the configuration file [found here](https://github.com/SYS-265-Final/SYS-265-Final/blob/main/Configuration-Files/dhcp02/dhcpd.conf).
+4. Adjust Firewall Rules
+    1. ```sudo firewall-cmd --add-port=647/tcp```
+    2. ```sudo firewall-cmd --add-port=647/udp```
+5. Enable, start and check the status of DHCP
+    1. ```sudo systemctl enable dhcpd```
+    2. ```sudo systemctl start dhcpd```
+    3. ```sudo systemctl status dhcpd```
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/e5144b11-f236-48de-acf5-86a33db5f0be)
 
