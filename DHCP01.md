@@ -35,4 +35,20 @@ Confirmation:
 3. ```cd /etc/sudoers.d/```
 4. ```wget https://raw.githubusercontent.com/SYS-265-Final/SYS-265-Final/main/Configuration-Files/Ansible/linux-sudo-config```
 5. ```mv linux-sudo-config sys-265-final```
-6. On ```MGMT01```, ```ssh-copy-id -i id_rsa.pub deployer@172.16.1.10```
+6. On ```MGMT01```, ```ssh-copy-id -i id_rsa.pub deployer@172.16.1.10``
+
+### Setting up Primary Redundant DHCP
+
+1. Install DHCP
+    1. ```sudo yum install dhcp -y```
+2. Edit the DHCP configuration
+    1. ```sudo vi /etc/dhcp/dhcpd.conf```
+3. Fill in with the configuration file [found here](https://github.com/SYS-265-Final/SYS-265-Final/blob/main/Configuration-Files/dhcp01/dhcpd.conf).
+4. Adjust Firewall Rules
+    1. ```sudo firewall-cmd --add-port=647/tcp```
+    2. ```sudo firewall-cmd --add-port=647/udp```
+5. Enable, start and check the status of DHCP
+    1. ```sudo systemctl enable dhcpd```
+    2. ```sudo systemctl start dhcpd```
+    3. ```sudo systemctl status dhcpd```
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/e5144b11-f236-48de-acf5-86a33db5f0be)
