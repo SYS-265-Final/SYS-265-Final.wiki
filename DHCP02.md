@@ -70,7 +70,7 @@ Confirmation:
     1. ```nmtui```  
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/667ef27e-b92c-4017-a58a-1de662ef137b)
 
-### Setting up redundant DHCP
+### Setting up secondary redundant DHCP
 1. Install DHCP
     1. ```sudo yum install dhcp -y```
 2. Edit the DHCP configuration
