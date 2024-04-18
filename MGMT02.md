@@ -37,3 +37,11 @@
 
 Confirmation that ansible is working: ```ansible all -m ping -i inventory.txt```  
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/ba30c157-4608-42a2-9950-9184dff09aef)
+
+## [Issue #45](https://github.com/SYS-265-Final/SYS-265-Final/issues/45)
+Other issues completed with this issue: [Issue #46](https://github.com/SYS-265-Final/SYS-265-Final/issues/46)
+
+1. Edit ```inventory.txt```  
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/b99319fc-2c41-45ca-9f74-ca07f9e77a89)
+2. 
+
