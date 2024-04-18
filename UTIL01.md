@@ -26,3 +26,12 @@ Network confirmation:
 
 Confirmation:  
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/74949548/29ce2cc1-23f8-4f6c-8c2b-471395d802fa)
+
+## [Issue #47](https://github.com/SYS-265-Final/SYS-265-Final/issues/47)
+
+1. ```sudo adduser deployer```
+2. ```sudo passwd deployer```
+3. ```sudo usermod -aG wheel deployer```
+4. Log into ```MGMT02``` to set up ssh credentials for docker.
+    1. ```ssh-copy-id deployer@docker01```
+    2. Test via ```ssh deployer@docker01```
