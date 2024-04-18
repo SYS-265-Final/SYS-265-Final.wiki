@@ -8,7 +8,7 @@
 3. Make change to wallpaper within DFS share
 4. Force update group policy
     1. Launch command prompt
-    2. '''gpupdate /forcce'''
+    2. ```gpupdate /force```
 5. Log out and back in to showcase changed wallpaper
 
 # Demo Video
