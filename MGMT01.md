@@ -51,3 +51,6 @@ In order to allow ICMP requests through the Firewall, I needed to adjust the set
 3. Navigate to `User Configuration/Policy/Windows Settings/Folder Redirection`
 4. Adjust properties as follows:
 
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/8cf5f60d-5611-40c5-9d42-49f25169b4ea)
+
+
