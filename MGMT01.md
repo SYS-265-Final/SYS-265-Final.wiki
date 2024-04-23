@@ -44,4 +44,10 @@ In order to allow ICMP requests through the Firewall, I needed to adjust the set
 
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/1c8671cd-7d9d-4090-838b-796521207b9b)
 
+# Setting up DFS Group policy
+
+1. Navigate to group policy manager
+2. Create a new GPO under bickenbuggets.local
+3. Navigate to `User Configuration/Policy/Windows Settings/Folder Redirection`
+4. Adjust properties as follows:
 
