@@ -4,5 +4,5 @@
 2. Run the file with ```ansible-playbook MGMT02-Ansible-APT-Docker.yaml``` on ```MGMT02```.
 3. Show that Docker has been installed on ```Docker01```.
 
-Optional:
+Optional:  
 4. Change the package name to another package found in the Apt repos.
