@@ -1,1 +1,5 @@
-RVTM 10
+Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.
+
+
+(I will edit this)
+
