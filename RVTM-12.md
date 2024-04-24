@@ -4,5 +4,5 @@
 2. Run the file with ```ansible-playbook MGMT02-Ansible-YUM-Python3.yaml``` on ```MGMT02```.
 3. Show that Docker has been installed on ```Util```.
 
-Optional:
+Optional:  
 4. Change the package name to another package found in the YUM repos.
