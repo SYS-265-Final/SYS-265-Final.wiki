@@ -1,9 +1,4 @@
-Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.
-
-
-(I will edit this)
-
--show gpo, file share with the user accounts 
+## # Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.
 
 
 1. On mgmt01, go into server manager
@@ -29,5 +24,5 @@ Lastly, any photos/documents that are placed in the folder can now be readily av
 
 **The account "bickenbugget-adm" is the account that has access to this folder
 
-
+## DEMO: 
 
