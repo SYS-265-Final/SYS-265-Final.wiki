@@ -19,6 +19,7 @@
 
 To test to see if this folder is accessible to wks01 and wks02, type the following (highlighted in the photo below): 
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/70920308/27a0d80d-7ff8-4f53-ab96-809c7f913691)
+**this photo was taken IN wks01**
 
 Lastly, any photos/documents that are placed in the folder can now be readily available to access
 
