@@ -4,7 +4,7 @@
 1. On mgmt01, go into server manager
 2. Manage: add roles and features
 3. Follow the wizard select the server that has the file share in it
-4. Download DFS name space (under file share and services)
+4. Download DFS namespace (under file share and services)
 5. Install
 
 1. Tools
@@ -19,7 +19,7 @@
 
 To test to see if this folder is accessible to wks01 and wks02, type the following (highlighted in the photo below): 
 ![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/70920308/27a0d80d-7ff8-4f53-ab96-809c7f913691)
-**this photo was taken IN wks01**
+**This photo was taken IN wks01**
 
 Lastly, any photos/documents that are placed in the folder can now be readily available to access
 This is what the GPO looks like on MGMT01: 
@@ -27,6 +27,9 @@ This is what the GPO looks like on MGMT01:
 
 
 **The account "bickenbugget-adm" is the account that has access to this folder
+
+Source: https://www.youtube.com/watch?v=XGmxZNRTrgY
+
 
 ## DEMO VIDEO: 
 
