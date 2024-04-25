@@ -1,1 +1,9 @@
-RVTM 6
+# Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
+
+1. 
+2. 
+3. 
+4. 
+5. 
+
+# Demo Video
