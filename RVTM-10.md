@@ -22,6 +22,9 @@ To test to see if this folder is accessible to wks01 and wks02, type the followi
 **this photo was taken IN wks01**
 
 Lastly, any photos/documents that are placed in the folder can now be readily available to access
+This is what the GPO looks like on MGMT01: 
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/70920308/b93dce50-e3a2-4ea3-ba11-2903b783fa3e)
+
 
 **The account "bickenbugget-adm" is the account that has access to this folder
 
