@@ -12,3 +12,5 @@
 5. Log out and back in to showcase changed wallpaper
 
 # Demo Video
+
+https://drive.google.com/file/d/1-fej1TAQL0w9vuppaH10alwFt1zqj2bV/view?usp=sharing
