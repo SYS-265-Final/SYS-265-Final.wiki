@@ -35,3 +35,20 @@ Confirmation:
 4. Log into ```MGMT02``` to set up ssh credentials for docker.
     1. ```ssh-copy-id deployer@docker01```
     2. Test via ```ssh deployer@docker01```
+
+### Allowing Linux Admins group to sudo
+
+1. Create `linux-admins` domain group, and `linuxadmin` domain user.
+    1. On MGMT01, open Active Directory Users and Computers.
+    2. Underneath users, add a new group and name it `linux-admins`.
+    3. Create a new user named `linuxadmin` and add it to the newly created `linux-admins` group.
+2. Adjust sudoers list to add `linuxadmin` group
+    1. On UTIL01 run the command `sudo visudo`
+    2. Add the following lines:
+
+`# Allow members of the 'linux-admins' AD group to execute any command as root`
+
+`%linux-admins@bickenbugget.local ALL=(ALL) ALL`
+
+    3. Restart sssd
+        1. `sudo systemctl restart sssd`
