@@ -6,4 +6,4 @@
 5. Showcase being able to manage AD via MGMT01
 
 # Demo Video
-[Demo Video By KC](https://drive.google.com/file/d/1tJmtfxMA1No5FSlNqC2p4orA0eIDy_yA/view?t=3m38s) 
+[Demo Video by KC](https://drive.google.com/file/d/1tJmtfxMA1No5FSlNqC2p4orA0eIDy_yA/view?t=3m38s) 
