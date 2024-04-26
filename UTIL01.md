@@ -44,11 +44,9 @@ Confirmation:
     3. Create a new user named `linuxadmin` and add it to the newly created `linux-admins` group.
 2. Adjust sudoers list to add `linuxadmin` group
     1. On UTIL01 run the command `sudo visudo`
-    2. Add the following lines:
+    2. Add the following line:
 
-`# Allow members of the 'linux-admins' AD group to execute any command as root`
-
-`%linux-admins@bickenbugget.local ALL=(ALL) ALL`
+    `%linux-admins@bickenbugget.local ALL=(ALL) ALL`
 
     3. Restart sssd
         1. `sudo systemctl restart sssd`
