@@ -31,7 +31,8 @@ Our final project involved building medium-sized enterprise from scratch for a c
 
 ## Network Diagram 🌐 
 
-![Network Diagram drawio (1)](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/assets/122812369/fc97a297-c87b-4d55-aa72-f3ddc22611d8)
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/56d388a0-6e9f-411c-bd35-aeaae5bdfdf3)
+
 
 # Milestones 📝 
 | Milestone:  | Description:                                                                                                                                                                                                                                                                                                                                                                           |
