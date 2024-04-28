@@ -8,3 +8,5 @@
 6. Run `sudo su` to indicate successful attempt
 
 # Demo Video
+
+A demo video for RVTM 06 [can be viewed here.](https://drive.google.com/file/d/15lAzdEkz4gkbd6xGnmmwQF3chcuGd1fF/view?usp=sharing)
