@@ -31,8 +31,7 @@ Our final project involved building medium-sized enterprise from scratch for a c
 
 ## Network Diagram 🌐 
 
-![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/56d388a0-6e9f-411c-bd35-aeaae5bdfdf3)
-
+![image](https://github.com/SYS-265-Final/SYS-265-Final/assets/122812369/130fac2a-7fc2-4dcc-a442-743c9ffe4236)
 
 # Milestones 📝 
 | Milestone:  | Description:                                                                                                                                                                                                                                                                                                                                                                           |
