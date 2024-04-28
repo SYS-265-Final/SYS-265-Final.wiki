@@ -11,5 +11,5 @@
 
 # Demo Video
 
-https://drive.google.com/file/d/1Pr0_9ytlXA2mzSbM5Lh9kYIV3rAhhqcB/view?usp=sharing
+A demo video can be viewed [at this link here.](https://drive.google.com/file/d/1ebK6UGhL-GB9vYCrbKzi1od_E24Sq-IT/view?t=17m12s)
 
