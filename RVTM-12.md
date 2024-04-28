@@ -8,3 +8,7 @@ Note: RTMV 4 and 12 share the same information because we killed two birds with 
 
 Optional:  
 4. Change the package name to another package found in the YUM repos.
+
+# Demo video
+
+A demo video showcasing RVTM 12 can be viewed [at this link here.](https://drive.google.com/file/d/1ebK6UGhL-GB9vYCrbKzi1od_E24Sq-IT/view?t=14m38s)
