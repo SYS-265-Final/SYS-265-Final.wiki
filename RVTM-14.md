@@ -10,3 +10,6 @@
 4. Back in Active Directory Users and Computers showcase the newly added user.
 
 # Demo Video
+
+https://drive.google.com/file/d/1Pr0_9ytlXA2mzSbM5Lh9kYIV3rAhhqcB/view?usp=sharing
+
